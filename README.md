@@ -1,1 +1,1 @@
-# .github
+The Bay Compassion is a faith-motivated nonprofit that partners with local churches and community organizations across the Bay Area to serve neighbors through four core programs: Compassion Education, Compassion Health, Compassion Food, and Compassion Homeless Care. Their long-term vision is a physical Compassion Center that brings these services under one roof to address the community's physical, emotional, and spiritual needs.
